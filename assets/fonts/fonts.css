@@ -1,0 +1,31 @@
+/* Prata — акцидентный шрифт (OFL), кириллица и латиница, локальный хостинг */
+@font-face {
+  font-family: 'Prata';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./prata-400.woff2') format('woff2');
+}
+
+/* Golos Text — текстовый шрифт (OFL), кириллица, латиница и знак рубля, локальный хостинг */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./golos-text-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('./golos-text-500.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('./golos-text-600.woff2') format('woff2');
+}
